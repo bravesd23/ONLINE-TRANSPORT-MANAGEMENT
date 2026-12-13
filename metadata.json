@@ -1,0 +1,6 @@
+{
+  "name": "Vehicle Service Manager",
+  "description": "Fleet booking, trip fare calculation, payment ledger, and financial reporting workspace for transport and vehicle-arrangement businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
