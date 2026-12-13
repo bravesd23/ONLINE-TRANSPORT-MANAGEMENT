@@ -1,7 +1,8 @@
 {
-  "name": "react-example",
+  "name": "vehicle-service-manager",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Full-stack fleet booking, trip fare calculation, payment ledger, and financial reporting platform.",
   "type": "module",
   "scripts": {
     "dev": "tsx server.ts",

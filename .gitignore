@@ -2,7 +2,13 @@ node_modules/
 build/
 dist/
 coverage/
+backups/
+tmp/
 .DS_Store
 *.log
+*.tsbuildinfo
 .env*
 !.env.example
+.vscode/
+.idea/
+

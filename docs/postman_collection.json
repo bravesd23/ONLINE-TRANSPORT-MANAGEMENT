@@ -64,6 +64,14 @@
       "name": "Bookings & Payments",
       "item": [
         {
+          "name": "Get Shared Suggestions",
+          "request": {
+            "method": "GET",
+            "header": [{ "key": "Authorization", "value": "Bearer {{accessToken}}" }],
+            "url": "{{baseUrl}}/api/bookings/suggestions"
+          }
+        },
+        {
           "name": "List Bookings",
           "request": {
             "method": "GET",
@@ -82,7 +90,7 @@
             "url": "{{baseUrl}}/api/bookings",
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"vehicleNumber\": \"OD02AB1234\",\n  \"vehicleTypeId\": 1,\n  \"ownerName\": \"Rajesh Mohanty\",\n  \"ownerMobile\": \"9861234567\",\n  \"fromLocation\": \"Bhubaneswar\",\n  \"toLocation\": \"Rourkela\",\n  \"tripDate\": \"2026-12-15T09:00:00.000Z\",\n  \"totalFare\": 25000,\n  \"advanceAmount\": 8000,\n  \"remarks\": \"Steel consignment\"\n}"
+              "raw": "{\n  \"vehicleNumber\": \"OD02AB1234\",\n  \"vehicleTypeId\": 1,\n  \"ownerName\": \"Rajesh Mohanty\",\n  \"ownerMobile\": \"9861234567\",\n  \"factoryName\": \"Kalinga Steel Plant\",\n  \"materials\": \"Steel Coils\",\n  \"fromLocation\": \"Bhubaneswar\",\n  \"toLocation\": \"Rourkela\",\n  \"tripDate\": \"2026-12-15T09:00:00.000Z\",\n  \"totalFare\": 25000,\n  \"advanceAmount\": 8000,\n  \"remarks\": \"Steel consignment\"\n}"
             }
           }
         },
